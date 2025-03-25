@@ -1,1 +1,6 @@
-Welcome to the PruebaWikis wiki!
+# titulo
+
+## Como instalar
+
+
+### comentarios
